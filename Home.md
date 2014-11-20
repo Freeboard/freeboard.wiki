@@ -10,10 +10,10 @@ See the Readme file for detailed information on how to setup and use freeboard.
 
 Below are some user created widgets.  See the respective readme files on how to setup and use them. 
 
-+ Highcharts widget - https://github.com/hugocore/freeboard.io-plugins/tree/master/widgets
-+ Table widget - https://github.com/daleroy1/freeboard-table
-+ RAG Indicator widget - https://github.com/daleroy1/freeboard-widget-rag
++ [Highcharts widget](https://github.com/hugocore/freeboard.io-plugins/tree/master/widgets)
++ [Table widget](https://github.com/daleroy1/freeboard-table)
++ [RAG Status widget](https://github.com/daleroy1/freeboard-widget-rag)
 
 ###Additional datasource plugins
 
-+ node.js datasource plugin - https://github.com/hugocore/freeboard.io-plugins/blob/master/datasources/plugin_nodejs_sample/README.md
++ [node.js datasource plugin](https://github.com/hugocore/freeboard.io-plugins/blob/master/datasources/plugin_nodejs_sample/README.md)
