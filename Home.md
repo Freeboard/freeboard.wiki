@@ -11,6 +11,7 @@ See the Readme file for detailed information on how to setup and use freeboard.
 Below are some user created widgets.  See the respective readme files on how to setup and use them. 
 
 + [Highcharts widget](https://github.com/hugocore/freeboard.io-plugins/tree/master/widgets)
++ [Handlebar.js widget](https://github.com/jritsema/freeboard-handlebars)
 + [Table widget](https://github.com/daleroy1/freeboard-table)
 + [RAG Status widget](https://github.com/daleroy1/freeboard-widget-rag)
 
