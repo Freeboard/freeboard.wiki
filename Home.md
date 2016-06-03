@@ -13,6 +13,7 @@ Below are some user created widgets.  See the respective readme files on how to 
 + [Highcharts widget](https://github.com/hugocore/freeboard.io-plugins/tree/master/widgets)
 + [Handlebar.js widget](https://github.com/jritsema/freeboard-handlebars)
 + [jqPlot widget](https://github.com/jritsema/freeboard-jqplot)
++ [C3.js charts widget](https://github.com/Lobaro/freeboard-c3-charts)
 + [Table widget](https://github.com/daleroy1/freeboard-table)
 + [RAG Status widget](https://github.com/daleroy1/freeboard-widget-rag)
 
